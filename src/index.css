@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Jost', system-ui, sans-serif;
+  --color-ivory: #f5f0e8;
+  --color-ivory-dim: #e8e1d4;
+  --color-charcoal: #111110;
+  --color-charcoal-mid: #1e1e1c;
+  --color-charcoal-light: #2c2c29;
+  --color-gold: #c9a96e;
+  --color-gold-light: #dfc48f;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #faf8f4;
+  color: #1e1c18;
+  font-family: 'Jost', system-ui, sans-serif;
+  font-weight: 300;
+  letter-spacing: 0.01em;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #2c2c29; border-radius: 2px; }
+
+/* Selection */
+::selection { background: #c9a96e22; color: #f5f0e8; }
